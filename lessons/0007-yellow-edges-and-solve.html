@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 7: Position Yellow Edges — Solve the Cube!</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+
+<h1>Lesson 7: Position Yellow Edges — Solve the Cube!</h1>
+<p class="meta">Final step · ~15 minutes</p>
+
+<h2>What you'll learn</h2>
+<ul>
+  <li>How to cycle the last three yellow edges into place</li>
+  <li>How to solve the cube from any scramble</li>
+</ul>
+
+<h2>Before you start</h2>
+<p>You should have <strong>all four yellow corners in their correct positions</strong> (from <a href="../lessons/0006-position-yellow-corners.html">Lesson 6</a>). The yellow face is complete on top.</p>
+
+<h2>The goal</h2>
+<p>Cycle the remaining yellow edges into their correct positions. When they snap into place — the cube is solved.</p>
+
+<div class="tip">
+  <strong>Success looks like:</strong> Every face is a single solid colour. You did it.
+</div>
+
+<h2>The final algorithm: the U-perm</h2>
+
+<div class="algo-block">R U' R U R U R U' R' U' R2</div>
+
+<p>This cycles three edges <strong>clockwise</strong> when viewed from above, keeping the fourth edge fixed. It doesn't affect corners or the yellow face.</p>
+
+<h2>How to use it</h2>
+
+<div class="step">
+  <h3>1. Turn U to match as many edges as possible</h3>
+  <p>Rotate the top layer (<kbd>U</kbd>) and see how many edge side colours match their centres below.</p>
+</div>
+
+<div class="step">
+  <h3>2. Check how many edges are correct</h3>
+  <ul>
+    <li><strong>4 correct:</strong> The cube is solved! 🎉</li>
+    <li><strong>1 correct:</strong> Hold it at the <strong>back</strong> (furthest from you). Apply the U-perm once. If not solved, apply once more.</li>
+    <li><strong>0 correct:</strong> Apply the U-perm from <em>any</em> position. Now one edge should be correct. Go back to step 2.</li>
+  </ul>
+</div>
+
+<div class="step">
+  <h3>3. Apply the U-perm</h3>
+  <div class="algo-block">R &nbsp; U' &nbsp; R &nbsp; U &nbsp; R &nbsp; U &nbsp; R &nbsp; U' &nbsp; R' &nbsp; U' &nbsp; R2</div>
+  <p>Say it as you go: <em>"R, U-prime, R, U, R, U, R, U-prime, R-prime, U-prime, R-two."</em></p>
+
+  <div class="note">
+    <strong>Notice the pattern:</strong> Most of the sequence is <kbd>R U' R U R U R U' R' U'</kbd> — a long run of R and U moves — finished with <kbd>R2</kbd>. Keep your right hand on the right face and your left hand on the top face throughout.
+  </div>
+</div>
+
+<h2>What if it cycles the wrong way?</h2>
+
+<p>The U-perm above cycles edges <strong>clockwise</strong>. If after two applications the edges still aren't solved, you need the counter-clockwise version:</p>
+
+<div class="algo-block">R2 U R U R' U' R' U' R' U R'</div>
+
+<p>This is the reverse. Use it when the clockwise version cycles edges but doesn't solve them.</p>
+
+<div class="tip">
+  <strong>Cheat:</strong> Can't remember both? Apply the clockwise version <strong>three times</strong> — that's the same as one counter-clockwise cycle. Or just learn both — they share the same hand motion, reversed.
+</div>
+
+<h2>Putting it all together: the full solve</h2>
+
+<p>You now know every step of the layer-by-layer method. Here's your complete reference:</p>
+
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
+  <tr style="border-bottom:1px solid var(--border);">
+    <th style="text-align:left; padding:0.5rem;">Step</th>
+    <th style="text-align:left; padding:0.5rem;">Goal</th>
+    <th style="text-align:left; padding:0.5rem;">Algorithms</th>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">1</td>
+    <td style="padding:0.5rem;">White cross</td>
+    <td style="padding:0.5rem;">Intuitive (Daisy method)</td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">2</td>
+    <td style="padding:0.5rem;">White corners</td>
+    <td style="padding:0.5rem;"><kbd>R U R' U'</kbd></td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">3</td>
+    <td style="padding:0.5rem;">Second layer</td>
+    <td style="padding:0.5rem;"><kbd>U R U' R' U' F' U F</kbd> (right)<br><kbd>U' L' U L U F U' F'</kbd> (left)</td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">4</td>
+    <td style="padding:0.5rem;">Yellow cross</td>
+    <td style="padding:0.5rem;"><kbd>F R U R' U' F'</kbd></td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">5</td>
+    <td style="padding:0.5rem;">Yellow face</td>
+    <td style="padding:0.5rem;"><kbd>R U R' U'</kbd> (repeat per corner)</td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">6</td>
+    <td style="padding:0.5rem;">Position corners</td>
+    <td style="padding:0.5rem;"><kbd>L' U R U' L U R' U'</kbd></td>
+  </tr>
+  <tr>
+    <td style="padding:0.5rem;">7</td>
+    <td style="padding:0.5rem;">Position edges</td>
+    <td style="padding:0.5rem;"><kbd>R U' R U R U R U' R' U' R2</kbd></td>
+  </tr>
+</table>
+
+<h2>Celebrate!</h2>
+<p>The first solve is a milestone. It might take 5 minutes — that's normal. Each time you practise, it gets faster and smoother. Here's what to do now:</p>
+
+<ol>
+  <li><strong>Scramble and solve</strong> from start to finish. Don't look at the lessons if you can help it — retrieval builds memory.</li>
+  <li><strong>Notice where you hesitate.</strong> Which step needs more practise? Revisit that lesson.</li>
+  <li><strong>Solve three times in a row</strong> without checking the lessons. That's real mastery.</li>
+</ol>
+
+<h2>Check your understanding</h2>
+<ol>
+  <li>Where should the correct edge be when you apply the U-perm?</li>
+  <li>What do you do if applying the U-perm twice doesn't solve the cube?</li>
+  <li>How many algorithms do you need total for the layer-by-layer method?</li>
+</ol>
+
+<h2>What's next?</h2>
+<ul>
+  <li>Practise until you can solve consistently under 5 minutes.</li>
+  <li>Try solving with a different colour cross (e.g., blue or green) — the method is identical.</li>
+  <li>Join <a href="https://reddit.com/r/Cubers" target="_blank">r/Cubers</a> to share your progress and learn from others.</li>
+</ul>
+
+<h2>Recommended resource</h2>
+<p><a href="https://ruwix.com/the-rubiks-cube/how-to-solve-the-rubiks-cube-beginners-method/" target="_blank">Ruwix: Beginner's Method</a> — full reference with animations for every step.</p>
+<p><a href="https://www.youtube.com/watch?v=PW2J8IblczM" target="_blank">CubeHead tutorial (YouTube)</a> — full walkthrough.</p>
+<p>Reference: <a href="../reference/glossary.html">Glossary</a></p>
+
+<div class="meta">
+  <p><strong>Stuck?</strong> Ask your teacher (the agent) — celebrate your win or debug where you're stuck!</p>
+  <p><a href="../lessons/0006-position-yellow-corners.html">← Lesson 6: Position Corners</a></p>
+</div>
+
+</body>
+</html>

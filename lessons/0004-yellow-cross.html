@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 4: The Yellow Cross</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+
+<h1>Lesson 4: The Yellow Cross</h1>
+<p class="meta">First step of the last layer · ~15 minutes</p>
+
+<h2>What you'll learn</h2>
+<ul>
+  <li>How to recognise the three yellow edge patterns on top</li>
+  <li>One algorithm to turn any pattern into a yellow cross</li>
+</ul>
+
+<h2>Before you start</h2>
+<p>You should have the <strong>first two layers solved</strong>. If not, practise <a href="../lessons/0003-second-layer-edges.html">Lesson 3</a> first.</p>
+
+<p>Hold the cube with <strong>yellow on top</strong>, white on bottom.</p>
+
+<h2>The goal</h2>
+<p>Form a yellow cross on the top face. We don't care about matching the side colours yet — just get the four yellow edges facing up.</p>
+
+<div class="tip">
+  <strong>Success looks like:</strong> A yellow cross on top. The side colours of the edges probably don't match their centres yet — that's fine, we fix that in the next lesson.
+</div>
+
+<h2>The only algorithm you need</h2>
+<p>This is the Righty Algo (from <a href="../lessons/0001-cube-anatomy-and-white-cross.html">Lesson 1</a>) wrapped in front-face moves:</p>
+
+<div class="algo-block">F &nbsp; R U R' U' &nbsp; F'</div>
+
+<p>Breakdown:</p>
+<ol>
+  <li><kbd>F</kbd> — Front face clockwise</li>
+  <li><kbd>R U R' U'</kbd> — The Righty Algo</li>
+  <li><kbd>F'</kbd> — Front face counter-clockwise</li>
+</ol>
+
+<div class="note">
+  <strong>You already know 80% of this.</strong> The inner 4 moves are the Righty Algo. The <kbd>F</kbd> and <kbd>F'</kbd> just set up and clean up. Practise the whole sequence as one smooth motion: F-Right-F'.
+</div>
+
+<h2>The three patterns</h2>
+
+<p>Look at the top face. Ignore the corners — only look at the four yellow edge pieces. You'll see one of these:</p>
+
+<div class="step">
+  <h3>Pattern 1: Yellow dot</h3>
+  <p>No yellow edges on top. Only the yellow centre is visible.</p>
+  <p><strong>Do this:</strong> Apply the algorithm once from <em>any</em> orientation.</p>
+  <div class="algo-block">F R U R' U' F'</div>
+  <p>This will turn the dot into an L-shape. Then handle it as Pattern 2.</p>
+</div>
+
+<div class="step">
+  <h3>Pattern 2: Yellow L</h3>
+  <p>Two yellow edges that form an L-shape. One points up, one points left.</p>
+  <p><strong>Do this:</strong> Hold the cube so the L is in the <strong>top-front-left</strong> corner (the two yellow edges are at the 12 o'clock and 9 o'clock positions). Apply the algorithm once.</p>
+  <div class="algo-block">F R U R' U' F'</div>
+  <p>This turns the L into a horizontal line. Then handle it as Pattern 3.</p>
+</div>
+
+<div class="step">
+  <h3>Pattern 3: Yellow line</h3>
+  <p>Two yellow edges in a straight line across the top.</p>
+  <p><strong>Do this:</strong> Hold the cube so the line is <strong>horizontal</strong> (left to right, not vertical). Apply the algorithm once.</p>
+  <div class="algo-block">F R U R' U' F'</div>
+  <p>This turns the line into a full yellow cross.</p>
+</div>
+
+<div class="step">
+  <h3>Pattern 4: Yellow cross (already done!)</h3>
+  <p>All four yellow edges face up. Skip this step — you're ready for the next lesson.</p>
+</div>
+
+<h2>Summary</h2>
+
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
+  <tr style="border-bottom:1px solid var(--border);">
+    <th style="text-align:left; padding:0.5rem;">Pattern</th>
+    <th style="text-align:left; padding:0.5rem;">Orientation</th>
+    <th style="text-align:left; padding:0.5rem;">Times to apply</th>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">Dot</td>
+    <td style="padding:0.5rem;">Any</td>
+    <td style="padding:0.5rem;">3 (dot → L → line → cross)</td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">L</td>
+    <td style="padding:0.5rem;">Top-front-left</td>
+    <td style="padding:0.5rem;">2 (L → line → cross)</td>
+  </tr>
+  <tr>
+    <td style="padding:0.5rem;">Line</td>
+    <td style="padding:0.5rem;">Horizontal</td>
+    <td style="padding:0.5rem;">1 (line → cross)</td>
+  </tr>
+</table>
+
+<h2>Common mistakes</h2>
+<ul>
+  <li><strong>Wrong orientation for L.</strong> The L must be in the top-front-left corner (edges at 12 o'clock and 9 o'clock). If you hold it in the wrong corner, you'll cycle back to a dot.</li>
+  <li><strong>Wrong orientation for line.</strong> The line must be horizontal. If it's vertical, the algorithm won't work.</li>
+  <li><strong>Counting corners.</strong> Don't look at the corners — they'll be a mix of orientations. Only count the edges.</li>
+</ul>
+
+<h2>Practice</h2>
+<ol>
+  <li>Scramble and solve up to the end of the second layer (review Lessons 1–3 if needed).</li>
+  <li>Apply the yellow cross algorithm. If you get a dot, apply 3 times. If L, apply twice. If line, apply once.</li>
+  <li>Repeat until you can recognise all three patterns instantly.</li>
+</ol>
+
+<h2>Check your understanding</h2>
+<ol>
+  <li>What three patterns can appear before the yellow cross?</li>
+  <li>How should you hold the cube for each pattern?</li>
+  <li>Where in the algorithm do you see the Righty Algo?</li>
+</ol>
+
+<h2>Recommended resource</h2>
+<p><a href="https://ruwix.com/the-rubiks-cube/how-to-solve-the-rubiks-cube-beginners-method/" target="_blank">Ruwix: Beginner's Method</a> — see Step 4 for the yellow cross with animations.</p>
+<p><a href="https://www.youtube.com/watch?v=PW2J8IblczM" target="_blank">CubeHead tutorial (YouTube)</a> — watch 6:53–8:14 for the yellow cross.</p>
+<p>Reference: <a href="../reference/glossary.html">Glossary</a></p>
+
+<div class="meta">
+  <p><strong>Stuck?</strong> Ask your teacher (the agent) — describe what pattern you see and how you're holding the cube.</p>
+  <p><a href="../lessons/0003-second-layer-edges.html">← Lesson 3: Second Layer</a> · <a href="../lessons/0005-yellow-face.html">Lesson 5: Yellow Face →</a></p>
+</div>
+
+</body>
+</html>

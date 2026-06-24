@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 1: Cube Anatomy & the White Cross</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+
+<h1>Lesson 1: Cube Anatomy &amp; the White Cross</h1>
+<p class="meta">First solve milestone · ~20 minutes</p>
+
+<h2>What you'll learn</h2>
+<ul>
+  <li>The names of the cube's parts</li>
+  <li>How to read and write cube moves (notation)</li>
+  <li>How to solve the white cross — the first step of the layer-by-layer method</li>
+</ul>
+
+<h2>Know your cube</h2>
+<p>A 3×3 Rubik's Cube has three types of pieces:</p>
+
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
+  <tr style="border-bottom:1px solid var(--border);">
+    <th style="text-align:left; padding:0.5rem;">Piece</th>
+    <th style="text-align:left; padding:0.5rem;">Count</th>
+    <th style="text-align:left; padding:0.5rem;">Stickers</th>
+    <th style="text-align:left; padding:0.5rem;">Can it move?</th>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">Center</td>
+    <td style="padding:0.5rem;">6</td>
+    <td style="padding:0.5rem;">1</td>
+    <td style="padding:0.5rem;">No — fixed relative to each other</td>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);">
+    <td style="padding:0.5rem;">Edge</td>
+    <td style="padding:0.5rem;">12</td>
+    <td style="padding:0.5rem;">2</td>
+    <td style="padding:0.5rem;">Yes — moves between edge positions</td>
+  </tr>
+  <tr>
+    <td style="padding:0.5rem;">Corner</td>
+    <td style="padding:0.5rem;">8</td>
+    <td style="padding:0.5rem;">3</td>
+    <td style="padding:0.5rem;">Yes — moves between corner positions</td>
+  </tr>
+</table>
+
+<p><strong>The centres never move relative to each other.</strong> White is always opposite yellow, red opposite orange, green opposite blue. This is your compass — pick a centre and build around it.</p>
+
+<h2>Notation: the language of algorithms</h2>
+<p>Every move is one letter. A letter alone = clockwise 90°. Add <kbd>'</kbd> = counter-clockwise 90°. Add <kbd>2</kbd> = 180°.</p>
+
+<table style="width:100%; border-collapse:collapse; margin:1rem 0;">
+  <tr style="border-bottom:1px solid var(--border);">
+    <th style="text-align:left; padding:0.5rem;">Move</th>
+    <th style="text-align:left; padding:0.5rem;">Meaning</th>
+  </tr>
+  <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.5rem;"><kbd>R</kbd></td><td style="padding:0.5rem;">Right face clockwise</td></tr>
+  <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.5rem;"><kbd>R'</kbd></td><td style="padding:0.5rem;">Right face counter-clockwise</td></tr>
+  <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.5rem;"><kbd>L</kbd></td><td style="padding:0.5rem;">Left face clockwise</td></tr>
+  <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.5rem;"><kbd>U</kbd></td><td style="padding:0.5rem;">Up (top) face clockwise</td></tr>
+  <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.5rem;"><kbd>D</kbd></td><td style="padding:0.5rem;">Down (bottom) face clockwise</td></tr>
+  <tr style="border-bottom:1px solid var(--border);"><td style="padding:0.5rem;"><kbd>F</kbd></td><td style="padding:0.5rem;">Front face clockwise</td></tr>
+  <tr><td style="padding:0.5rem;"><kbd>B</kbd></td><td style="padding:0.5rem;">Back face clockwise</td></tr>
+</table>
+
+<p>The single most important algorithm you'll learn (memorise it now):</p>
+
+<div class="algo-block">R U R' U'</div>
+<p>Cubers call this the <strong>Righty Algorithm</strong>. It moves pieces around without disturbing solved ones. You'll use it in almost every step.</p>
+
+<h2>Your first milestone: the white cross</h2>
+<p>Hold your cube with the <strong>white centre on top</strong>. Goal: get four white edge pieces around the white centre, with each edge's <em>other colour</em> matching its side centre.</p>
+
+<h3>The "Daisy" warmup</h3>
+<ol>
+  <li>Find white edge pieces in the middle and bottom layers.</li>
+  <li>Move each one up to the top layer (around the yellow centre). Rotate the top layer so the spot you're inserting into is empty.</li>
+  <li>Once all four white edges are on top around the yellow centre, you have a Daisy.</li>
+</ol>
+
+<h3>Daisy → White Cross</h3>
+<ol>
+  <li>Rotate the top layer so a white edge's side colour lines up with its matching centre.</li>
+  <li>Rotate that face 180° to move the white edge to the bottom.</li>
+  <li>Repeat for all four edges. Flip the cube — you should have a white cross on bottom.</li>
+</ol>
+
+<div class="note">
+  <strong>No single algorithm for the cross.</strong> This step is deliberately intuitive — it builds spatial reasoning. Practise until it feels natural.
+</div>
+
+<h2>Check your understanding</h2>
+<ol>
+  <li>How many stickers does a corner piece have? An edge?</li>
+  <li>What does <kbd>'</kbd> mean in <kbd>R'</kbd>?</li>
+  <li>Why can you always use the centre colours as a reference?</li>
+</ol>
+
+<h2>Recommended resource</h2>
+<p><a href="https://www.youtube.com/watch?v=PW2J8IblczM" target="_blank">CubeHead: How to Solve a Rubik's Cube (YouTube)</a> — watch 0:00–2:24.</p>
+<p>Bookmark the <a href="../reference/glossary.html">Glossary</a> for quick reference.</p>
+
+<div class="meta">
+  <p><strong>Stuck?</strong> Ask your teacher (the agent) anything.</p>
+  <p>Next: <a href="../lessons/0002-white-corners.html">Lesson 2 — White Corners →</a></p>
+</div>
+
+</body>
+</html>

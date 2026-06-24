@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 6: Positioning the Yellow Corners</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+
+<h1>Lesson 6: Positioning the Yellow Corners</h1>
+<p class="meta">Second step of the last layer · ~15 minutes</p>
+
+<h2>What you'll learn</h2>
+<ul>
+  <li>How to recognise whether a yellow corner is in the right position</li>
+  <li>One algorithm to cycle three corners into their correct spots</li>
+</ul>
+
+<h2>Before you start</h2>
+<p>You should have a <strong>complete yellow face</strong> on top. If not, practise <a href="../lessons/0005-yellow-face.html">Lesson 5</a> first.</p>
+
+<p>Hold the cube with <strong>yellow on top</strong>.</p>
+
+<h2>The goal</h2>
+<p>Move each yellow corner into its correct position (where its two side colours match the centres below them). The corners may stay rotated any way — we just want them in the right <em>spot</em>.</p>
+
+<div class="tip">
+  <strong>Success looks like:</strong> All four yellow corners are between the right centres. The side colours of the top layer may not be aligned yet — edges come next.
+</div>
+
+<h2>What "correct position" means</h2>
+<p>A corner is in the correct position when the two non-yellow stickers match the two centres they sit between. For example:</p>
+<ul>
+  <li>A <strong>red-blue-yellow</strong> corner belongs between the <strong>red</strong> centre and the <strong>blue</strong> centre.</li>
+  <li>It doesn't matter if the yellow is facing up or not — being in the right <em>spot</em> is what counts for this step.</li>
+</ul>
+
+<p>Look at each of the four top-layer corners and check them against the side centres below. Count how many are already in the correct position:</p>
+
+<div class="step">
+  <h3>If one corner is correct</h3>
+  <p>Hold the cube so that correct corner is at the <strong>front-right</strong> position. Apply:</p>
+  <div class="algo-block">L' U R U' L U R' U'</div>
+  <p>This cycles the other three corners. Check all four corners. If they're not all correct, apply the algorithm <strong>once more</strong> (same hold — correct corner at front-right).</p>
+</div>
+
+<div class="step">
+  <h3>If no corner is correct</h3>
+  <p>Apply the algorithm <strong>once from any position</strong>. Now one corner should be correct. Hold that corner at front-right and apply the algorithm once or twice as above.</p>
+  <div class="algo-block">L' U R U' L U R' U'</div>
+</div>
+
+<div class="step">
+  <h3>If all four are correct</h3>
+  <p>Skip this step — you're ready for Lesson 7!</p>
+</div>
+
+<h2>Memorise the Niklas</h2>
+<p>This algorithm is called the <strong>Niklas</strong>. It swaps three corners without disturbing the yellow face or the edges:</p>
+
+<div class="algo-block">L' &nbsp; U &nbsp; R &nbsp; U' &nbsp; L &nbsp; U &nbsp; R' &nbsp; U'</div>
+
+<p>Practise the hand motion until it flows:</p>
+<ol>
+  <li><kbd>L'</kbd> — Left face away from you</li>
+  <li><kbd>U</kbd> — Top clockwise</li>
+  <li><kbd>R</kbd> — Right face toward you</li>
+  <li><kbd>U'</kbd> — Top counter-clockwise</li>
+  <li><kbd>L</kbd> — Left face toward you</li>
+  <li><kbd>U</kbd> — Top clockwise</li>
+  <li><kbd>R'</kbd> — Right face away from you</li>
+  <li><kbd>U'</kbd> — Top counter-clockwise</li>
+</ol>
+
+<div class="note">
+  <strong>Pattern to spot:</strong> The Niklas moves the left face up, then the right face, then left down, then right down — with U turns in between. It's a commutator (do something, move, undo it, move back).
+</div>
+
+<h2>Common mistakes</h2>
+<ul>
+  <li><strong>Confusing position vs orientation.</strong> A corner can be in the right spot but still twisted (yellow not facing up). In this step, we only care about the <em>spot</em> — orientation was handled in Lesson 5.</li>
+  <li><strong>Wrong hold.</strong> The correct corner must be at <strong>front-right</strong>, not front-left or back-right.</li>
+  <li><strong>Applying too many times.</strong> The Niklas cycles corners, so two applications bring them back to where they started. Apply at most twice.</li>
+</ul>
+
+<h2>Practice</h2>
+<ol>
+  <li>Scramble and solve through the yellow face (review Lessons 1–5 if needed).</li>
+  <li>Check corner positions. Apply Niklas until all four corners are in the right spots.</li>
+  <li>Repeat until you can recognise correct vs incorrect corners at a glance.</li>
+</ol>
+
+<h2>Check your understanding</h2>
+<ol>
+  <li>How can you tell if a corner is in the correct position?</li>
+  <li>Where should you hold the correct corner when applying Niklas?</li>
+  <li>What happens if you apply Niklas three times? (Try it!)</li>
+</ol>
+
+<h2>Recommended resource</h2>
+<p><a href="https://ruwix.com/the-rubiks-cube/how-to-solve-the-rubiks-cube-beginners-method/" target="_blank">Ruwix: Beginner's Method</a> — see Step 6 for corner positioning.</p>
+<p><a href="https://www.youtube.com/watch?v=PW2J8IblczM" target="_blank">CubeHead tutorial (YouTube)</a> — watch 8:14–9:37 for corner positioning.</p>
+<p>Reference: <a href="../reference/glossary.html">Glossary</a></p>
+
+<div class="meta">
+  <p><strong>Stuck?</strong> Ask your teacher (the agent) — describe which corners look correct and where you're holding them.</p>
+  <p><a href="../lessons/0005-yellow-face.html">← Lesson 5: Yellow Face</a> · <a href="../lessons/0007-yellow-edges-and-solve.html">Lesson 7: Solve the Cube →</a></p>
+</div>
+
+</body>
+</html>

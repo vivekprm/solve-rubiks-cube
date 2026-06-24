@@ -1,0 +1,164 @@
+/* Shared stylesheet for Rubik's Cube lessons */
+/* Inspired by Tufte CSS — clean, readable, print-friendly */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=JetBrains+Mono&display=swap');
+
+:root {
+  --bg: #fffff8;
+  --text: #111;
+  --accent: #2563eb;
+  --accent-light: #dbeafe;
+  --border: #d0d0d0;
+  --code-bg: #f5f5f0;
+  --green: #22c55e;
+  --yellow: #eab308;
+  --red: #ef4444;
+  --blue: #3b82f6;
+  --orange: #f97316;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', Georgia, serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  line-height: 1.2;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h1 { font-size: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.15rem; }
+
+p, ul, ol { margin-bottom: 1rem; }
+
+ul, ol { padding-left: 1.5rem; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+code, .algo {
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  font-size: 0.9em;
+  background: var(--code-bg);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+
+pre {
+  background: var(--code-bg);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+  font-size: 0.9em;
+}
+
+.algo-block {
+  background: var(--code-bg);
+  border-left: 4px solid var(--accent);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.1em;
+  letter-spacing: 0.05em;
+  border-radius: 0 6px 6px 0;
+}
+
+.note {
+  background: var(--accent-light);
+  border-left: 4px solid var(--accent);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.95em;
+}
+
+.warn {
+  background: #fef3c7;
+  border-left: 4px solid var(--yellow);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.95em;
+}
+
+.tip {
+  background: #f0fdf4;
+  border-left: 4px solid var(--green);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.95em;
+}
+
+.step {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.step h3 { margin-top: 0; }
+
+.cube-diagram {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.cube-diagram table {
+  border-collapse: collapse;
+}
+
+.cube-diagram td {
+  width: 2.2rem;
+  height: 2.2rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid #999;
+}
+
+.cube-diagram td.w { background: #fff; }
+.cube-diagram td.y { background: var(--yellow); }
+.cube-diagram td.g { background: var(--green); color: #fff; }
+.cube-diagram td.b { background: var(--blue); color: #fff; }
+.cube-diagram td.r { background: var(--red); color: #fff; }
+.cube-diagram td.o { background: var(--orange); color: #fff; }
+.cube-diagram td.dim { background: #ddd; }
+
+.meta {
+  font-size: 0.85em;
+  color: #666;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+kbd {
+  font-family: 'JetBrains Mono', monospace;
+  background: #eee;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 0.1em 0.4em;
+  font-size: 0.85em;
+  box-shadow: 0 1px 0 #bbb;
+}
+
+@media print {
+  body { max-width: 100%; padding: 0.5in; font-size: 11pt; }
+  .meta { margin-top: 2rem; }
+}
